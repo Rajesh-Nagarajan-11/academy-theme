@@ -12,7 +12,6 @@ unrelated to latent security vulnerabilities, please head to
 the appropriate repository and submit a [new issue](../../issues/new/choose).
 
 ### When to report a security vulnerability?
-
 Send us a report whenever you:
 
 - Think Layer5 projects have a potential security vulnerability.
